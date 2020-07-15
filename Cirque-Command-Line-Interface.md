@@ -8,6 +8,7 @@ Cirque provides a CLI interface that gives developers an alternative way of acce
 ![Ciruque CLI](https://user-images.githubusercontent.com/8865458/87507486-b53fba00-c62a-11ea-80de-892b8390f871.png)
 
 ## Supported Command:
+tab completion supported.
 ```
 ~/Github$ sudo venv-test/bin/python3 -m cirque.common.cirqueprompt --thread_path Github/cirque/openthread/output/x86_64-unknown-linux-gnu/bin
 Welcome to cirque shell 1.7.6
